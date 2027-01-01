@@ -6,7 +6,7 @@ const blogRoutes = require('./routes/blogRoutes');
 const app = express();
 
 const dbURI = `mongodb+srv://${username}:${password}@cluster0.r64vm.mongodb.net/nodetuts?retryWrites=true&w=majority`;
-mongoose.connect(dbURI,{useNewUrlParser: true, useUnifiedTopology:true})
+mongoose.connect(dbURI)
 .then(result=> console.log("Connected to DB"))
 .catch(err => console.log('Error in connecting to DB'))
 
